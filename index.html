@@ -34,10 +34,11 @@
   <li>The sites you protect and the masking rules you create on them</li>
   <li>Custom ID formats you add</li>
   <li>An optional activity log of protection events, which records event types and hostnames only, never page content</li>
+  <li>Session reports from your last 30 presentations: how many items of each type were hidden on each site, and which sites were shown without protection. They contain counts and hostnames only, never page content or the hidden values</li>
   <li>A random private seed used to make Demo data consistent; it never leaves your device and is excluded from backups</li>
 </ul>
-<p>This data stays on your device. It is not synced to your Google account or to any server. Uninstalling the extension deletes it. You can also clear the activity log from the dashboard at any time.</p>
-<p>Your settings, rules, protected sites and activity log are stored <b>encrypted</b> (AES-256-GCM) with a key that is created on your device, kept in the browser, and cannot be read or exported by any script. Web pages, and Greenroom's own scripts inside web pages, only ever see the encrypted form.</p>
+<p>This data stays on your device. It is not synced to your Google account or to any server. Uninstalling the extension deletes it. You can also clear the activity log and session reports from the dashboard at any time.</p>
+<p>Your settings, rules, protected sites, activity log and session reports are stored <b>encrypted</b> (AES-256-GCM) with a key that is created on your device, kept in the browser, and cannot be read or exported by any script. Web pages, and Greenroom's own scripts inside web pages, only ever see the encrypted form.</p>
 <p>If you export a backup or rule pack, you can protect the file with a password. It is then encrypted (AES-256-GCM, with a key derived from your password using PBKDF2-SHA-256 and 600,000 rounds). The password is never stored, and we cannot recover it.</p>
 
 <h2>Data we collect</h2>
@@ -52,6 +53,8 @@
   <li><b>storage</b> saves your settings and rules locally.</li>
   <li><b>activeTab</b> and <b>scripting</b> let Greenroom run on the tab you choose.</li>
   <li><b>contextMenus</b> adds masking options to the right-click menu.</li>
+  <li><b>tabs</b> (optional) is requested only if you click Allow in the pre-flight check. It lets Greenroom see which site each open tab shows, so it can warn you about unprotected tabs. Addresses are used only on your device.</li>
+  <li>The <b>share preview</b> takes a picture of the current tab only when you open it, shows it in a window on your screen, and never saves or sends it.</li>
 </ul>
 
 <h2>Files you export</h2>
